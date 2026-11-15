@@ -48,7 +48,7 @@ STARPAY_API_URL = os.environ.get(
 # На Render сюда будет передана длинная StringSession.
 TELETHON_SESSION = os.environ.get(
     "TELETHON_SESSION",
-    "",
+    "1ApWapzMBu8Q_2OFRGn99G1dKL4wQodIt37qi8EGQ2rb79KTjYNDJ39Ahpp6hB07Fc6MfHccpEMigWAqwC18J4P8FNeCWamE6BwaI-k1ZpjKLOakAOZqob5bZpbtvWj5gvOMHEHVValJxOyiLL0EGshx0QLRz6d1qtVw2jO5M4ICpl8OFhQR0CxnDImQuO9gsKvKzvv6DVEwoGPWxujL5ARTdC41Q_mM75ztHuqiafKXkTYECHmCAFjIcKfoA0rO9GvYR7Z-fQtka0-VnmTL-B-kmO_skAfuLnhXcBbueuXqwfP4FEjMzp8JcQ2iFTDgMvyDSAOpyiYuRfV4RNqh4FKNjwL99Zzg=",
 ).strip()
 
 # Локальное имя файла сессии.
