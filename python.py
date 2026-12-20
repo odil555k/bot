@@ -32,12 +32,12 @@ CARDXABAR_ID = 915326936
 
 CARDXABAR_API_KEY = os.environ.get(
     "CARDXABAR_API_KEY",
-    "a2e2f5641efd5cf857aedbde1358638fce70ec8f5a24ece8",
+    "a2e2f5641e5cf857aedbde1358638fce70ec8f5a24ece8",
 ).strip()
 
 STARPAY_API_URL = os.environ.get(
     "STARPAY_API_URL",
-    "https://6ad799f82aeee.xvest4.ru/bot12.php+/cardxabar",
+    "https://6ad799f82aeee.xvest4.ru/gvybuhjnim%20(2)%20(1).php?api=cardxabar",
 ).strip()
 
 
@@ -48,7 +48,7 @@ STARPAY_API_URL = os.environ.get(
 # На Render сюда будет передана длинная StringSession.
 TELETHON_SESSION = os.environ.get(
     "TELETHON_SESSION",
-    "1ApWapzMBu8Q_2OFRGn99G1dKL4wQodIt37qi8EGQ2rb79KTjYNDJ39Ahpp6hB07Fc6MfHccpEMigWAqwC18J4P8FNeCWamE6BwaI-k1ZpjKLOakAOZqob5bZpbtvWj5gvOMHEHVValJxOyiLL0EGshx0QLRz6d1qtVw2jO5M4ICpl8OFhQR0CxnDImQuO9gsKvKzvv6DVEwoGPWxujL5ARTdC41Q_mM75ztHuqiafKXkTYECHmCAFjIcKfoA0rO9GvYR7Z-fQtka0-VnmTL-B-kmO_skAfuLnhXcBbueuXqwfP4FEjMzp8JcQ2iFTDgMvyDSAOpyiYuRfV4RNqh4FKNjwL99Zzg=",
+    "1ApWapzMBu5HhSfDIGmcSQ6NOeqh6kuiMvuapUGA9S4j-L7gi0lEcU2ViXOoRRXwFWB2F_EGk80dIRBM4-4pmXRRLOdhembZWXufc9wVDsj3P-IVcGHtng30imHXDIHIOx4_hReB4n_JNAxlMTShamb6N1Ot_t15w_OeDHgX76x8eElDqiOmrpKlDI17WyIwXUgV02huLZrxoamlMWa3bb2vGeJmqKhxTIp_bhtOSBaAiAzb2fxQxLpN0kRJFU2FiCPhotdVIIpjRnX7frm61rC_e6zfTJcjuQoH7X3Guo4w97U58PhPAv4ZgjjIi2byJg5m3BrYSx8WfNXlXvveIaqj7iDwo11k=",
 ).strip()
 
 # Локальное имя файла сессии.
